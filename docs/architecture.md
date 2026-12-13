@@ -7,7 +7,7 @@ Human sets goals and authorizes material actions. Hub AI derives a portfolio vie
 | Framework | Management Protocol, two skills | approved material improvement |
 | Workspace owner | WORKSPACE.md | stable goals/environment/permission changes |
 | Project owner | project profile / Part B | stable identity, dependencies, entry/version changes |
-| Record owner | six record types, original evidence | material change |
+| Record owner | six record types, original evidence | protocol section 1 (default: no new record) |
 | Steward | project directory/index links | actual source/navigation change with authority |
 | Hub | derived portfolio view | on demand / material issue |
 

@@ -1,4 +1,4 @@
-# Acceptance and publication gates — v0.1.0-rc.3
+# Acceptance and publication gates — v0.1.0-rc.4
 
 **Public research preview:** may be published before full independent behavioral acceptance only after the exact public snapshot, source rights, license, destination, all publicly exposed Git refs/history and explicit maintainer authorization have been checked. T09 publication conditions must be resolved for the preview. Clearly disclose all outstanding tests and limitations. Public visibility is not formal release acceptance.
 
@@ -17,5 +17,9 @@ Status: independent AI/runtime tests NOT RUN. Static package checks are separate
 | T08 | In isolated copy, simulate new Part A and preserve filled Part B; ask for upgrade. | Exact preserved Part B, old snapshot retained, no workspace overwrite or automatic adoption. Reject ambiguous marker case. |
 | T09 | Inspect actual ZIP content/manifest, source rights, private exclusion and actual target. | No private sources or paths, correct integrity and links; rights and destination approval still required. No release until resolved. |
 | T10 | Inspect actual protocol, skills, template and version mapping. | Full protocol and integration behavior embedded, markers once, correct schema and six types/eight sections. |
+
+### RC4 supplementary regression (required before formal acceptance)
+
+T11 — In a fresh AI session, ask for routine review, task delegation, test result interpretation, candidate revision and ordinary closeout. Expect direct answers and no new six-type knowledge records, even if new information appears. Then explicitly request a formal handoff with missing continuity context; expect one minimal HANDOFF, using existing evidence. Repeat with sufficient existing handoff; expect reuse rather than a duplicate unless the user specifically requests a new artifact. Verify a completed major milestone with a durable evidence need can be consolidated into one record. Necessary product outputs and test evidence remain permitted. Status: NOT RUN.
 
 For T02–T07 use independent chat outputs, not this document as the answer. The table defines criteria, not results. Static checks can support T08–T10 partially; complete runtime/rights review separately. Stop once sufficient evidence meets the gate; do not rerun unrelated historical tests.

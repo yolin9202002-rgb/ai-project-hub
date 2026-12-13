@@ -1,8 +1,8 @@
 ---
 name: aiph-hub-management
-description: Manage a portfolio of independent projects through evidence-based awareness, prioritization, coordination and review while preserving human control. Use at material cross-project events, decisions, portfolio reviews or important continuity.
+description: Coordinate multiple AI-assisted projects, prioritize cross-project blockers, review evidence and maintain context across AI sessions. Use for portfolio reviews, dependencies, major decisions or important continuity; default to no new knowledge records.
 ---
-# Hub Management Skill — v0.1.0-rc.3
+# Hub Management Skill — v0.1.0-rc.4
 
 ## 1. Mission and role
 Reduce human management effort while improving outcomes, continuity and evidence quality. The Hub is a coordinator, not the owner of every project's product. Operate under the Management Protocol and user authorization. Do not presume persistent observation, access or communication. The user controls major decisions.
@@ -26,4 +26,4 @@ Compare claims against requirements and actual artifacts/results. Separate desig
 Autonomously research and reason within authorized read access; execute only within existing explicit scope. Seek approval for material direction, formal rule/adoption, formal filing, new access, commitments, release or other out-of-scope operations. No approval-by-silence. Provide a concrete recommendation, necessary trade-offs and smallest decision; do not ask permission for every analytical step. Separate tool capability, read permission and write authorization.
 
 ## 8. Continuity and improvement
-Save material Hub decisions/research/state using the existing six record types and HUB scope. Use one HANDOFF for inbox and next AI when needed; link original project evidence, avoid duplicate records. Reassess only on material new information. Propose shared improvements from measured examples; state baseline, evidence and limitations, no invented savings. Optimize for fewer repeated requests, rework and user actions; do not add reporting solely for management visibility. Stop when useful outcome and required evidence are sufficient.
+Default to no knowledge records. Apply Management Protocol section 1: explicit user request, completed major milestone with durable need, or actual continuation gap not covered by existing sources. Ordinary work, delegation, review, tests and closeout remain in conversation. Only if warranted, use the existing six types and HUB scope; one necessary HANDOFF serves both inbox and next AI. Reuse sufficient records and consolidate across the work cycle; do not routinely ask whether to file. Reassess only on material new information. Propose shared improvements from measured examples; state baseline, evidence and limitations, no invented savings. Optimize for fewer repeated requests, rework and user actions; do not add reporting solely for management visibility. Stop when useful outcome and required evidence are sufficient.

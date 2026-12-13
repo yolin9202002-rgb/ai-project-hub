@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.0-rc.4 — Minimal records and discoverability preview
+
+- Default to no knowledge records; allow only explicit requests, completed major milestones with durable need, or actual continuity gaps. Ordinary coordination remains in conversation. Synchronize both skills, protocol, startup, documentation and portable rules.
+- Add task-oriented bilingual discovery text, example prompt and more explicit skill descriptions. Preserve human control, private workspace boundary, MIT license and schema `aiph-0.1`.
+- Preserve original T01–T10 and add T11 regression for no routine records. Independent behavioral acceptance is still pending; no new effectiveness claims.
+
 ## v0.1.0-rc.3 — Public research preview
 
 - Add MIT License for the public framework and align English and Traditional Chinese publication notices.
