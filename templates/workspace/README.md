@@ -1,0 +1,2 @@
+# Private workspace setup
+Copy this template into a new private directory outside the public repository. Fill WORKSPACE.md from actual user decisions. Create inbox/, raw/, reports/, knowledge/projects/ only as needed; never treat empty directories as formal knowledge. Use the protocol for receipt and filing. Do not commit filled workspace to the public repository. For chat-only users maintain this structure locally and supply selected copies to the AI; no direct access is assumed.
