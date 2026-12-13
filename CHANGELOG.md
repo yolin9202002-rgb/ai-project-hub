@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.0-rc.3 — Public research preview
+
+- Add MIT License for the public framework and align English and Traditional Chinese publication notices.
+- Distinguish the public research preview gate from formal release acceptance; preserve all T01–T10 test criteria and outstanding independent validation.
+- Update version labels, exact-file staging allowlist and snapshot manifest. No changes to management behavior, record schema or synthetic evidence; no new runtime or effectiveness claims.
+
 ## v0.1.0-rc.2 — Publication style review candidate
 
 - Align the bilingual research entry, shared human-agency statement, three principles, architecture and related research links.

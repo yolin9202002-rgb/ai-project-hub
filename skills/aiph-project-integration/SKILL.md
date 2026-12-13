@@ -2,7 +2,7 @@
 name: aiph-project-integration
 description: Integrate existing projects without replacing their rules, share durable knowledge and material status, coordinate across projects and resume work with portable context.
 ---
-# Project Integration Skill — v0.1.0-rc.2
+# Project Integration Skill — v0.1.0-rc.3
 
 ## 1. Use and access
 Use for durable research/decisions/progress/evidence, knowledge recall, important resumption, cross-project dependencies/capability adoption, or material release changes. Ordinary work uses existing project rules. Read the applicable protocol and profile; chat-only users use AIPH.md with both fixed rules and project profile. File-capable users read the integration skill, protocol and actual profile through authorized locations. Do not assume files, other chats or tools are accessible. First package receipt checks manifest when supplied; afterwards check only relevant sources.

@@ -7,4 +7,4 @@ AIPH 是 AI 多專案管理中樞，首版為文件與 Skill 驅動的管理框�
 4. 由中央 AI 根據實際來源提供專案總覽、優先工作、跨專案協調及審查；一般工作不額外回報。同一份 HANDOFF 供保存及接續。
 5. 所有正式採用、寫入、入庫、公開發布依實際授權；不要把私人 Workspace 提交公開 Repo。更新只替換共用層，保留各專案自身資料。
 
-詳細：[Getting started](getting-started.md)、[Architecture](architecture.md)、[Upgrade](upgrade.md)、[驗收](../tests/ACCEPTANCE.md)。目前為 v0.1.0-rc.2 候選，授權與正式發布待確認。
+詳細：[Getting started](getting-started.md)、[Architecture](architecture.md)、[Upgrade](upgrade.md)、[驗收](../tests/ACCEPTANCE.md)。目前為 v0.1.0-rc.3 公開研究預覽版，採 [MIT 授權](../LICENSE)；獨立 AI 行為驗收與正式版本發布仍待完成。

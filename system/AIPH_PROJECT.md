@@ -1,5 +1,5 @@
 # AI Project Hub — framework profile
-Version: v0.1.0-rc.2 (review candidate)
+Version: v0.1.0-rc.3 (public research preview)
 
 ## Identity
 AIPH is a file- and AI-driven management framework for independent projects. It is not a hosted service, scheduler, autonomous agent runtime or replacement for project tools.

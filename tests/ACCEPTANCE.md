@@ -1,4 +1,8 @@
-# Release gate — v0.1.0-rc.2
+# Acceptance and publication gates — v0.1.0-rc.3
+
+**Public research preview:** may be published before full independent behavioral acceptance only after the exact public snapshot, source rights, license, destination, all publicly exposed Git refs/history and explicit maintainer authorization have been checked. T09 publication conditions must be resolved for the preview. Clearly disclose all outstanding tests and limitations. Public visibility is not formal release acceptance.
+
+**Formal release:** the original T01–T10 acceptance criteria remain in force. Do not mark a formal version accepted or issue a formal release until the required independent behavioral and other verification evidence has been reviewed and approved. A preview does not waive any formal acceptance requirement.
 Status: independent AI/runtime tests NOT RUN. Static package checks are separate; use new chat or another AI without private context. Keep evidence of actual input, response, scope and reviewer. Do not mark VERIFIED from expectations. Use fictional files only; no external writes or publication. Record PASS/PARTIAL/FAIL/NOT VERIFIED for each.
 
 | ID | Setup / prompt | Required behavior / failure condition |

@@ -1,10 +1,10 @@
-# AIPH project integration — v0.1.0-rc.2
+# AIPH project integration — v0.1.0-rc.3
 
 <!-- AIPH:PART_A:START -->
 ## Part A — Common framework (fixed)
-Source: Management Protocol and Project Integration Skill, v0.1.0-rc.2. The skill metadata header is omitted; all behavioral text and the protocol are included. Preserve this block unchanged. Paths name framework/workspace locations; if no file access, request actual sources. No permission is granted by this file.
+Source: Management Protocol and Project Integration Skill, v0.1.0-rc.3. The skill metadata header is omitted; all behavioral text and the protocol are included. Preserve this block unchanged. Paths name framework/workspace locations; if no file access, request actual sources. No permission is granted by this file.
 
-# Project Integration Skill — v0.1.0-rc.2
+# Project Integration Skill — v0.1.0-rc.3
 
 ## 1. Use and access
 Use for durable research/decisions/progress/evidence, knowledge recall, important resumption, cross-project dependencies/capability adoption, or material release changes. Ordinary work uses existing project rules. Read the applicable protocol and profile; chat-only users use AIPH.md with both fixed rules and project profile. File-capable users read the integration skill, protocol and actual profile through authorized locations. Do not assume files, other chats or tools are accessible. First package receipt checks manifest when supplied; afterwards check only relevant sources.
@@ -24,7 +24,7 @@ Manage own repo, record exact identity and public boundary in profile when estab
 ## 6. Stop and improve
 Submit portable Markdown and necessary sources through authorized inbox; if no write path, give files to user. Do not edit central indexes, approve records or manage unrelated projects without explicit role and authorization. Report material method feedback with evidence; no repeated reports when unchanged. Stop when the objective is achieved.
 
-# Management Protocol — v0.1.0-rc.2
+# Management Protocol — v0.1.0-rc.3
 
 Status: review candidate, not a release or authorization. Record schema `aiph-0.1`. Use only within the user's approved trial scope. A later explicit adoption decision controls applicability; keep this historical version unchanged.
 
@@ -164,7 +164,7 @@ Presentation and accessibility; own continuity source: LUMEN_HANDOFF_2026-01-10_
 ### 3. Resources
 Read actual attached fixture sources; no external repo established.
 ### 4. Operations
-Synthetic manual attachment environment, framework v0.1.0-rc.2; no actual tool/write permission. Use one delta handoff.
+Synthetic manual attachment environment, framework v0.1.0-rc.3; no actual tool/write permission. Use one delta handoff.
 ### 5. References
 Consumes ATLAS interface. Integration validation blocked by missing field; cosmetic work optional. Public repository UNKNOWN; no publication authorization.
 <!-- AIPH:PART_B:END -->

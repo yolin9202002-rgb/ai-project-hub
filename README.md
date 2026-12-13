@@ -56,7 +56,7 @@ The fictional ATLAS research project and LUMEN interface project illustrate a cr
 
 ## Evidence and publication
 
-**v0.1.0-rc.2 — publication-style review candidate.** The underlying RC1 methods and acceptance criteria are unchanged apart from version labels. This is a file-based framework, not a standalone application, database, API or automated agent runtime. No independent runtime acceptance or causal improvement in quality, time, cost or human capability is established by static checks. See [acceptance plan](tests/ACCEPTANCE.md), [snapshot manifest](MANIFEST.md) and [changelog](CHANGELOG.md).
+**v0.1.0-rc.3 — public research preview.** The underlying RC1 methods and behavioral acceptance criteria are unchanged apart from version labels. Public preview status is distinct from formal release acceptance; independent AI/runtime validation remains pending. This is a file-based framework, not a standalone application, database, API or automated agent runtime. No independent runtime acceptance or causal improvement in quality, time, cost or human capability is established by static checks. See [acceptance plan](tests/ACCEPTANCE.md), [snapshot manifest](MANIFEST.md) and [changelog](CHANGELOG.md).
 
 ## Related Research
 
@@ -64,4 +64,4 @@ The fictional ATLAS research project and LUMEN interface project illustrate a cr
 
 ## License
 
-Rights, license selection and publication authorization are pending. No open-source license is granted by this candidate. Do not publish or redistribute until authorized. Private workspace records are outside the publication scope.
+[MIT License](LICENSE) — applies to the included public framework, documentation, blank templates and synthetic examples. It does not grant rights to users' private workspace records, private inputs, or separately sourced third-party materials. See the [acceptance plan](tests/ACCEPTANCE.md) for preview and formal-release conditions.

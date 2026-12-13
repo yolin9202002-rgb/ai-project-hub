@@ -1,4 +1,4 @@
-# Management Protocol — v0.1.0-rc.2
+# Management Protocol — v0.1.0-rc.3
 
 Status: review candidate, not a release or authorization. Record schema `aiph-0.1`. Use only within the user's approved trial scope. A later explicit adoption decision controls applicability; keep this historical version unchanged.
 
